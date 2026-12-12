@@ -1,46 +1,45 @@
-# 👋 Hi there! I'm Kunta Mallik Raj
+## Hi, I'm Kunta Mallik Raj
 
-**Software Engineer | Open Source Contributor | Tech Collaborator**
+**Backend software engineer at [eSentire](https://www.esentire.com).** I build real-time, event-driven systems, and the products that run on them.
 
-- 💼 Skilled in **C++, Python**, and **Full-Stack Web Development**
-- 🌱 Currently learning **System Design** and **Low-Level Programming**
-- 🤝 Actively contributing to open-source projects
-- 💬 Reach out to me for tech talk or collaboration
-- 📧 Email: kuntamallikraj@gmail.com
+At eSentire I own the real-time CDC and WebSocket infrastructure behind a multi-tenant SOC platform used by **2,000+ tenants**: Postgres triggers and Snowflake feed change events through Amazon SNS into a WebSocket service, so analysts and customers see each other's edits in about 200 ms.
 
----
+- **4.5M+ events a month** through the CDC pipeline I designed
+- **15 → 5 min** response time on critical findings, after re-architecting real-time alerting across 3 microservices
+- **45 s → 10 s** finding create/update latency, from async notification fan-out
 
-## 🔗 Connect With Me
+### What I'm building
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kuntamallikraj)  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/lint_whopper)  [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/mallik_1503)  [![GeeksforGeeks](https://img.shields.io/badge/GFG-%2318BC9C.svg?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/kuntamallikraj)
+| Project | What it is |
+|---|---|
+| **[eMpTy campus](https://emptycampus.com)** | School-management SaaS, live in 5 schools with 3,000+ parents and 350+ faculty |
+| **[HeyDSA](https://heydsa.com)** | Interview-prep platform with 1K+ users and 569+ problems |
+| **[DevDeck](https://marketplace.visualstudio.com/items?itemName=kuntamallikraj.devdeck-start-page)** | VS Code extension: a start page for your projects, with progress tracking. `ext install kuntamallikraj.devdeck-start-page` |
+| **[kasper-cache](https://pypi.org/project/kasper-cache/)** | Pluggable cache adapter: Redis, in-memory or Memcached behind one interface |
+| **[kasper-socket](https://pypi.org/project/kasper-socket/)** | Async WebSocket helper for connections, rooms, broadcast and presence |
+| **[kasper-idempotent](https://pypi.org/project/kasper-idempotent/)** | Redis-backed idempotency-key decorator for exactly-once event handlers |
 
----
+### Open source
 
-## 💻 Tech Stack
+- [grimmory-tools/grimmory](https://github.com/grimmory-tools/grimmory/pull/1581): convert AuthorMatchComponent state to signals (merged)
+- [mxm-mrz/backend_failure_lab](https://github.com/mxm-mrz/backend_failure_lab/pull/3): Mermaid diagrams for the N+1 queries case study (merged)
+- [ReginaldErzoah/Aniwa](https://github.com/ReginaldErzoah/Aniwa/pull/59): docstrings for the dataset reader (merged)
+- [carlos-emr/carlos](https://github.com/carlos-emr/carlos/pull/2414): enable the WAF rate-limit filter by default (open)
 
-### Programming Languages
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+### Stack
 
-### Frontend Development
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+- **Languages:** Python, SQL, C++, Java, TypeScript
+- **Backend:** FastAPI, Flask, WebSockets, Socket.IO, Redis, PostgreSQL, MySQL, LangChain
+- **Cloud and infra:** AWS (SNS, SQS, IAM, API Gateway), Snowflake, Oracle Cloud, Terraform, Helm, Docker, Grafana
+- **Concepts:** distributed systems, CDC, event-driven architecture, concurrency control, multi-tenancy, rate limiting
 
-### 🧠 Data & ML
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### Also
 
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+- I write about distributed systems at [distributedsystemsbymallik.hashnode.dev](https://distributedsystemsbymallik.hashnode.dev)
+- 2 published research papers (IEEE, Atlantis Press)
+- LeetCode Knight (1864), 1,000+ problems solved; GeeksforGeeks Institute Rank #1
+- B.Tech in IT, Vignan Institute of Technology and Science, 2025, Department Topper
 
-###  Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+### Get in touch
 
----
-
+[kuntamallikraj@gmail.com](mailto:kuntamallikraj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kuntamallikraj/) · [LeetCode](https://leetcode.com/u/mallik_1503/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/kuntamallikraj)
